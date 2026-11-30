@@ -6,7 +6,7 @@ This directory holds the original image binaries and their integrity manifest.
 
 - `original-hardware-photos/` — 43 original hardware/document photographs.
 - `generated-engineering-artwork/` — 9 generated/conceptual engineering images.
-- `IMAGE_MANIFEST.csv` — source filename, classification, dimensions where readable, byte size, and SHA-256.
+- `IMAGE_MANIFEST.csv` — source filename and evidence classification.
 
 The files are supplied in the prepared archive `V-E0_GitHub_Evidence_Upload.zip`. Extract the archive at the repository root, preserving the `docs/V-E0/evidence/` paths.
 
