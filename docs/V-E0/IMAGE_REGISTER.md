@@ -74,4 +74,4 @@ The archive documents visual inspection of scooter display/control hardware, PCB
 
 ## Integrity
 
-See [`IMAGE_MANIFEST.csv`](evidence/IMAGE_MANIFEST.csv) for file sizes, dimensions where readable, and SHA-256 hashes. Original images are preserved byte-for-byte.
+See [`IMAGE_MANIFEST.csv`](evidence/IMAGE_MANIFEST.csv) for the repository paths, filenames, and evidence classifications. Original images are preserved byte-for-byte.
