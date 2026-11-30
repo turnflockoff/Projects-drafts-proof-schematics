@@ -1,92 +1,77 @@
-# V-E0 / OEV OMSOC — Scooter PCB Image Evidence Register
+# V-E0 / OEV OMSOC — Image Evidence Register
 
-**Project label:** OEV / OMSOC Rideshare Reverse Engineering  
-**Work date:**  
-**Prepared archive:** 42 images — 29 original hardware photographs + 13 generated engineering illustrations.  
-**Binary publication status:** Descriptions and checksum inventory are being published here. The original image binaries are not yet committed; see the transfer note at the end.
+**Source archive:** `V-E0_Rideshare_Project_Complete_Collection.zip`  
+**Inventory:** 52 images — 43 original hardware/document photographs and 9 generated engineering illustrations.  
+**Capture dates:** not confirmed; intentionally left blank.
 
 ## Evidence classification
 
-- **Original evidence** means photographs supplied in the project conversation. These show physical items but do not, by themselves, prove electrical function, pinout, or operation.
-- **Generated concept** means AI-generated visual material created during design exploration. It is not an original hardware photograph, measured CAD, verified schematic, or manufacturing-ready design.
-- Dates remain blank unless directly established. Filename sequence is not treated as a date.
+- Original photographs/document images are source evidence. They show visible physical objects; they do not independently establish electrical function, pinout, protocol, or safe operation.
+- Generated engineering artwork is conceptual material. It is not an OEM schematic, verified pinout, measured CAD, or manufacturing-ready design.
+- Filenames are preserved from the supplied archive.
 
-## A. Original hardware photographs (29)
+## Original hardware and document photographs (43)
 
-| File | Description / proof value | Date |
-|---|---|---|
-| `IMG_4294.jpeg` | Wide layout photograph showing several scooter electronics parts together: enclosure/display elements and multiple green PCBs. Useful as assembly-context evidence; not a wiring diagram. | |
-| `IMG_4295.jpeg` | Rear/underside view of the black enclosure with a nine-port colored circular connector panel. Supports documenting the physical connector arrangement and molded housing. | |
-| `IMG_4296.jpeg` | Second close view of the nine-port connector panel on the enclosure back. Useful for comparing port order and colors; pin-level wiring is not established by this view. | |
-| `IMG_4297.jpeg` | Hand-held view of a narrow green PCB with a radio/module assembly and metal shield. Supports board identification and component-placement review. | |
-| `IMG_4298.jpeg` | Hand-held view of the main green PCB, showing component side and upper connector/shield area. Useful for board-outline and component inventory. | |
-| `IMG_4299.jpeg` | Full-board view of a green PCB with a large metal-shielded section and a square antenna-like component near one end. Useful for documenting overall layout. | |
-| `IMG_4300.jpeg` | Close view of the small module PCB, including a white identification label and metal shield. Useful for transcribing module/board identifiers where legible. | |
-| `IMG_4301.jpeg` | Reverse/alternate face of the module PCB, showing the labeled module and shielded RF section. Useful for comparing both sides of the module assembly. | |
-| `IMG_4302.jpeg` | Alternate view of the small module PCB and shield. Adds another angle for connector, mounting-hole, and component inspection. | |
-| `IMG_4303.jpeg` | Green display/interface PCB with a central IC and connector features. Useful for separating the display-side board from the larger main PCB. | |
-| `IMG_4304.jpeg` | Main PCB photographed with enclosure/connector hardware nearby. Useful for understanding the board's relation to the housing. | |
-| `IMG_4305.jpeg` | Main PCB and black enclosure shown together, including the upper antenna-like component and connector housing. Assembly-context evidence. | |
-| `IMG_4306.jpeg` | Close-up of the populated main PCB, showing multiple ICs, passives, and connector/test areas. Useful for silkscreen and component inspection. | |
-| `IMG_4307.jpeg` | Close-up of the upper/component region of the main PCB, including a square module/antenna component and nearby ICs. Useful for identifying component groupings. | |
-| `IMG_4308.jpeg` | Main PCB shown beside/under the black housing, with a square component and board mounting features visible. Useful for fit and assembly study. | |
-| `IMG_4309.jpeg` | Main PCB positioned in the enclosure, showing the physical board-to-housing relationship. Useful for preliminary mechanical layout review. | |
-| `IMG_4310.jpeg` | Rear view of the enclosure and nine colored circular ports. Useful for documenting connector-panel orientation and colors. | |
-| `IMG_4311.jpeg` | PCB installed in or aligned with the enclosure; component side visible. Useful for board placement and enclosure clearance review. | |
-| `IMG_4312.jpeg` | Another installed-board view with component-side details. Useful for checking board orientation and component locations. | |
-| `IMG_4313.jpeg` | Close view of the main PCB and upper shield/connector region. Useful for identifying the main board and inspecting visible silkscreen. | |
-| `IMG_4320.jpeg` | Battery-label photograph. Visible label text appears to state 46.8 V, 15 Ah, and 702 Wh. The smaller cell-configuration text is not clear enough to treat as verified. | |
-| `IMG_4CA13A3C-6E46-47E3-A8E8-9F04FD1DA576.jpeg` | Close photograph of the rear connector panel with nine colored ports. Supports connector-panel documentation and comparison with the numbered port list. | |
-| `IMG_67FABB23-8554-4C62-AF15-7F8549B9B791.jpeg` | Close photograph of the connector panel mounted in the black enclosure. Useful for documenting colors, arrangement, and housing geometry. | |
-| `IMG_6BEFE09D-6E5-472F-B693-2A4F64391955.jpeg` | Reverse-side view of a green PCB with a large central IC and visible solder-side traces/components. Useful for board-side comparison. | |
-| `IMG_80FAF62A-1F47-49ED-9D08-F04BCB01142A.jpeg` | Group photograph of multiple electronics boards and enclosure/display parts. Useful as an overall evidence inventory and assembly-context record. | |
-| `IMG_98A42CE2-1E93-4D20-9DC9-4B26A8864AA6.jpeg` | Close-up of a PCB component area, showing small surface-mount components and board circuitry. Useful for component-level inspection; values are not all legible. | |
-| `IMG_C16523C4-2DFA-48C0-8AC1-152ACA79FF6E.jpeg` | Main PCB and a separate module/display component shown together in the assembly. Useful for documenting distinct board sections. | |
-| `IMG_CBB27688-1E3E-424A-8981-4B6701A246B5.jpeg` | Reverse-side view of a smaller green PCB with a prominent central IC and mounting features. Useful for comparing the small interface/display board's two sides. | |
-| `IMG_FCF98993-7B21-4DDD-B369-3C554828368C.jpeg` | Front/display-side photograph showing the numeric display assembly and surrounding bezel/housing. Useful for recording the original user-interface hardware. | |
+- [`IMG_01AC6E45-A25A-4655-83B9-49AAD5665E45.jpeg`](evidence/original-hardware-photos/IMG_01AC6E45-A25A-4655-83B9-49AAD5665E45.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_0F817CAD-5550-4FB8-8F43-C0823706B818.jpeg`](evidence/original-hardware-photos/IMG_0F817CAD-5550-4FB8-8F43-C0823706B818.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_172DD977-287F-4D60-B968-F201E1B96575.jpeg`](evidence/original-hardware-photos/IMG_172DD977-287F-4D60-B968-F201E1B96575.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4294.jpeg`](evidence/original-hardware-photos/IMG_4294.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4295.jpeg`](evidence/original-hardware-photos/IMG_4295.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4296.jpeg`](evidence/original-hardware-photos/IMG_4296.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4297.jpeg`](evidence/original-hardware-photos/IMG_4297.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4298.jpeg`](evidence/original-hardware-photos/IMG_4298.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4299.jpeg`](evidence/original-hardware-photos/IMG_4299.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4300.jpeg`](evidence/original-hardware-photos/IMG_4300.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4301.jpeg`](evidence/original-hardware-photos/IMG_4301.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4302.jpeg`](evidence/original-hardware-photos/IMG_4302.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4303.jpeg`](evidence/original-hardware-photos/IMG_4303.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4304.jpeg`](evidence/original-hardware-photos/IMG_4304.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4305.jpeg`](evidence/original-hardware-photos/IMG_4305.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4306.jpeg`](evidence/original-hardware-photos/IMG_4306.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4307.jpeg`](evidence/original-hardware-photos/IMG_4307.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4308.jpeg`](evidence/original-hardware-photos/IMG_4308.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4309.jpeg`](evidence/original-hardware-photos/IMG_4309.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4310.jpeg`](evidence/original-hardware-photos/IMG_4310.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4311.jpeg`](evidence/original-hardware-photos/IMG_4311.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4312.jpeg`](evidence/original-hardware-photos/IMG_4312.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4313.jpeg`](evidence/original-hardware-photos/IMG_4313.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4320.jpeg`](evidence/original-hardware-photos/IMG_4320.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_4CA13A3C-6E46-47E3-A8E8-9F04FD1DA576.jpeg`](evidence/original-hardware-photos/IMG_4CA13A3C-6E46-47E3-A8E8-9F04FD1DA576.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_67FABB23-8554-4C62-AF15-7F8549B9B791.jpeg`](evidence/original-hardware-photos/IMG_67FABB23-8554-4C62-AF15-7F8549B9B791.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_6BEFE09D-6E5-472F-B693-2A4F64391955.jpeg`](evidence/original-hardware-photos/IMG_6BEFE09D-6E5-472F-B693-2A4F64391955.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_74608155-356D-4673-A7F0-686889B0E4D6.jpeg`](evidence/original-hardware-photos/IMG_74608155-356D-4673-A7F0-686889B0E4D6.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_7813230F-EA70-4DBD-BBC5-973C1287D37B.jpeg`](evidence/original-hardware-photos/IMG_7813230F-EA70-4DBD-BBC5-973C1287D37B.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_80FAF62A-1F47-49ED-9D08-F04BCB01142A.jpeg`](evidence/original-hardware-photos/IMG_80FAF62A-1F47-49ED-9D08-F04BCB01142A.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_98A42CE2-1E93-4D20-9DC9-4B26A8864AA6.jpeg`](evidence/original-hardware-photos/IMG_98A42CE2-1E93-4D20-9DC9-4B26A8864AA6.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_A720CAC8-ED09-4BE5-9F3F-33FDD53C6B76.jpeg`](evidence/original-hardware-photos/IMG_A720CAC8-ED09-4BE5-9F3F-33FDD53C6B76.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_C16523C4-2DFA-48C0-8AC1-152ACA79FF6E.jpeg`](evidence/original-hardware-photos/IMG_C16523C4-2DFA-48C0-8AC1-152ACA79FF6E.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_C80468FF-D6C3-43D5-9786-736ECCB84266.jpeg`](evidence/original-hardware-photos/IMG_C80468FF-D6C3-43D5-9786-736ECCB84266.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_CABB0C9D-69AD-4D47-BB88-B1FA12D58280.jpeg`](evidence/original-hardware-photos/IMG_CABB0C9D-69AD-4D47-BB88-B1FA12D58280.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_CBB27688-1E3E-424A-8981-4B6701A246B5.jpeg`](evidence/original-hardware-photos/IMG_CBB27688-1E3E-424A-8981-4B6701A246B5.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_D389F7C2-90DD-4B74-9269-1BC7FB4E8593.jpeg`](evidence/original-hardware-photos/IMG_D389F7C2-90DD-4B74-9269-1BC7FB4E8593.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_E110F02F-B442-4EE5-AC9E-6804BCC5E2FF.jpeg`](evidence/original-hardware-photos/IMG_E110F02F-B442-4EE5-AC9E-6804BCC5E2FF.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_E3030438-0104-47DF-8BE8-8AED24E1DEFB.jpeg`](evidence/original-hardware-photos/IMG_E3030438-0104-47DF-8BE8-8AED24E1DEFB.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_E43C42FF-6CF0-4207-BCFD-67A0740607CE.jpeg`](evidence/original-hardware-photos/IMG_E43C42FF-6CF0-4207-BCFD-67A0740607CE.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_E9D02FBC-43BF-4EE2-88FF-CD5C50A5C022.jpeg`](evidence/original-hardware-photos/IMG_E9D02FBC-43BF-4EE2-88FF-CD5C50A5C022.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_F9BC24A3-94EB-45A1-B910-E96F63EF6F78.jpeg`](evidence/original-hardware-photos/IMG_F9BC24A3-94EB-45A1-B910-E96F63EF6F78.jpeg) — original uploaded image; capture date not confirmed.
+- [`IMG_FCF98993-7B21-4DDD-B369-3C554828368C.jpeg`](evidence/original-hardware-photos/IMG_FCF98993-7B21-4DDD-B369-3C554828368C.jpeg) — original uploaded image; capture date not confirmed.
 
-## B. Generated engineering illustrations (13)
+## Generated engineering artwork (9)
 
-| File | Description / proof value | Date |
-|---|---|---|
-| `4cb58a05-ad01-4df9-a90d-90b077f5868f.png` | Generated technical teardown/infographic layout showing scooter display and PCB elements. Concept artwork only. | |
-| `7f88494f-6be3-4e21-a6a0-fe0dfe892254.png` | Generated technical teardown/infographic layout, visually similar to another generated poster in this set. Preserve as a separate source file. | |
-| `a_clean_technical_infographic_engineering_illustra.png` | Generated replacement-PCB concept with multiple board views and component-placement callouts. Model 1 concept; dimensions and footprints are not verified. | 2026-11-19 |
-| `a_detailed_infographic_diagram_scene_a_high_resol.png` | Generated technical infographic showing scooter display, board, connector, and system elements. Treat labels as proposed annotations, not measured findings. | |
-| `a_detailed_technical_wiring_diagram_image_a_clean.png` | Generated wiring/system diagram concept. Not an OEM schematic or verified pinout. | |
-| `a_high_detail_infographic_technical_teardown_pos.png` | Generated teardown poster with multiple views of display and electronics. Conceptual visual aid only. | |
-| `a_high_detail_technical_infographic_render_of_an_e.png` | Generated enclosure/assembly exploded-view concept. Model 2; physical stack-up and dimensions are not measured. | 2026-11-19 |
-| `a_high_detail_technical_teardown_poster_infograp.png` | Generated teardown poster; checksum indicates identical image content to other separately named files in this archive. Preserve filename for provenance. | |
-| `a_high_resolution_technical_wiring_diagram_schem.png` | Generated high-resolution wiring schematic-style illustration. Not electrically validated; do not wire from it. | |
-| `a_highly_detailed_technical_infographic_diagram_im.png` | Generated technical infographic with exploded electronics and connector details. Concept only. | |
-| `a_highly_detailed_technical_infographic_poster_s.png` | Generated technical poster with board/display callouts and visual component breakdown. Concept only. | |
-| `a_wide_infographic_diagram_image_clean_technical.png` | Generated wide infographic with connector panel, PCB views, and system blocks. Concept only. | |
-| `fb2f1392-1b6b-4e49-8367-009025e530e3.png` | Generated teardown/infographic image; checksum indicates identical content to other separately named files in this archive. Preserve filename for provenance. | |
+- [`Conceptual electric bike wiring diagram.png`](evidence/generated-engineering-artwork/Conceptual%20electric%20bike%20wiring%20diagram.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`Display Control Module PCB Trace Map.png`](evidence/generated-engineering-artwork/Display%20Control%20Module%20PCB%20Trace%20Map.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`Display Control Module Teardown Guide.png`](evidence/generated-engineering-artwork/Display%20Control%20Module%20Teardown%20Guide.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`E-scooter display control module guide.png`](evidence/generated-engineering-artwork/E-scooter%20display%20control%20module%20guide.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`ESP32 Dashboard Replacement Wiring Guide.png`](evidence/generated-engineering-artwork/ESP32%20Dashboard%20Replacement%20Wiring%20Guide.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`ESP32 PCB Engineering Assembly Infographic.png`](evidence/generated-engineering-artwork/ESP32%20PCB%20Engineering%20Assembly%20Infographic.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`ESP32 Smart E-Bike Dashboard Blueprint.png`](evidence/generated-engineering-artwork/ESP32%20Smart%20E-Bike%20Dashboard%20Blueprint.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`Electric Scooter Controller Exploded CAD Infographic.png`](evidence/generated-engineering-artwork/Electric%20Scooter%20Controller%20Exploded%20CAD%20Infographic.png) — generated/conceptual engineering artwork; not verified engineering data.
+- [`Electric bike wiring schematic design.png`](evidence/generated-engineering-artwork/Electric%20bike%20wiring%20schematic%20design.png) — generated/conceptual engineering artwork; not verified engineering data.
 
-## C. What this image set supports
+## What the images support
 
-The original photographs support the following limited claims:
-1. A physical scooter electronics assembly and multiple green PCBs were photographed.
-2. A rear connector panel with nine colored ports was photographed.
-3. A display assembly and enclosure were photographed.
-4. A battery label was photographed; visible text appears to show 46.8 V, 15 Ah, 702 Wh.
-5. Several board/module labels and test-point labels were previously transcribed from close-up photos, but each transcription should be rechecked against original-resolution images before design use.
+The archive documents visual inspection of scooter display/control hardware, PCB assemblies, connector panels, and related engineering concepts. The source archive does not establish a verified connector pinout, measured voltage table, decoded communications protocol, working replacement controller, fabricated replacement PCB, or successful powered vehicle test.
 
-The photos do **not** by themselves establish:
-- Exact connector pinout, polarity, voltage, current rating, or signal direction.
-- Data-bus protocol, baud rate, message format, or authentication.
-- Battery chemistry, cell count, maximum charge voltage, or BMS limits.
-- Compatibility with a specific motor controller.
-- That any generated replacement board will fit or function.
+## Integrity
 
-## D. Provenance and checksum
-
-The prepared ZIP contains `IMAGE_MANIFEST.csv`, with byte size and SHA-256 for each image. Use it to confirm file integrity after transfer. Preserve all 42 image files, including same-content duplicate render files with distinct source filenames.
-
-## E. Binary transfer status
-
-This GitHub publication pass can write repository text and Git objects, but the available connector does not provide a local-file-to-GitHub binary upload operation. Therefore, this commit publishes the image descriptions/proof register, **not the 42 image binaries**. The prepared archive remains available in the conversation as `OEV_OMSOC_Rideshare_Reverse_Engineering_Images.zip`. Upload its contents into:
-- `docs/V-E0/evidence/original-hardware-photos/`
-- `docs/V-E0/evidence/generated-concepts/`
-
-Do not mark the images as published until the actual binary files appear in the repository.
+See [`IMAGE_MANIFEST.csv`](evidence/IMAGE_MANIFEST.csv) for file sizes, dimensions where readable, and SHA-256 hashes. Original images are preserved byte-for-byte.
