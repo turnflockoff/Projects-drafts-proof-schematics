@@ -6,7 +6,7 @@
 - **43 original hardware/document photographs**
 - **9 generated engineering illustrations**
 - Detailed filenames and evidence classification: [IMAGE_REGISTER.md](IMAGE_REGISTER.md)
-- Integrity details: [evidence/IMAGE_MANIFEST.csv](evidence/IMAGE_MANIFEST.csv)
+- Filename and classification list: [evidence/IMAGE_MANIFEST.csv](evidence/IMAGE_MANIFEST.csv)
 
 ## Original-photo subject groups
 
