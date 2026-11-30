@@ -1,25 +1,21 @@
 # V-E0 / OEV OMSOC — Artifact Inventory
 
 ## Image archive
-- 42 image files total.
-- 29 original hardware photographs.
-- 13 generated engineering illustrations.
-- Archive manifest: `IMAGE_MANIFEST.csv` in the prepared ZIP.
-- Detailed per-image descriptions: [IMAGE_REGISTER.md](IMAGE_REGISTER.md).
+
+- **52 image files total**
+- **43 original hardware/document photographs**
+- **9 generated engineering illustrations**
+- Detailed filenames and evidence classification: [IMAGE_REGISTER.md](IMAGE_REGISTER.md)
+- Integrity details: [evidence/IMAGE_MANIFEST.csv](evidence/IMAGE_MANIFEST.csv)
 
 ## Original-photo subject groups
-- Scooter display and bezel.
-- Rear connector panel with nine colored ports.
-- Main populated PCB, alternate board faces, and component close-ups.
-- Smaller module/interface PCB.
-- PCB-to-enclosure assembly context.
-- Battery label.
+
+The source archive describes the original set as photographs of scooter hardware and related documents. The images should be inspected individually before making more specific claims about their contents.
 
 ## Generated-artwork subject groups
-- Replacement PCB concept (Model 1).
-- Enclosure/assembly exploded concept (Model 2).
-- Teardown posters and technical infographics.
-- Wiring/system diagram concepts.
+
+The nine conceptual files include wiring diagrams, display/control module teardown guides, PCB trace-map artwork, ESP32 dashboard and PCB concepts, and an exploded controller illustration.
 
 ## Status
-Descriptions and proof notes are committed as text. The 42 image binaries are not yet in this repository. Do not confuse a manifest or description with the image file itself.
+
+The complete source archive has been inspected and organized into separate original and generated categories. The GitHub-ready package is prepared, but the binary image files are **not yet committed to this repository**. A manifest or image register is not a substitute for the image files themselves.
